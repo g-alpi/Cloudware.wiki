@@ -1,3 +1,4 @@
 # BBDD
 
-![Cloudware BBDD](https://user-images.githubusercontent.com/73992540/168827189-8f8391c3-8b86-4e04-bb75-e8912418c122.png)
+![Cloudware BBDD](https://user-images.githubusercontent.com/73992540/168827485-1c6520f9-7b05-459a-9273-6df5a98f371a.png)
+
